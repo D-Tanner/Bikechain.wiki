@@ -1,1 +1,1 @@
-image
+![db_schema_bikechain](https://user-images.githubusercontent.com/41303594/109712199-faceda00-7b5c-11eb-905d-fa1630c3c9db.JPG)
