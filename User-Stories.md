@@ -96,3 +96,37 @@
     - Then I will not be able to create notes
 3. Given that I am a logged out user
     - Then I will not be able to see the logout button, rather I would see the login or signup button.
+# Create a Project
+
+
+##### As a logged-in user, I want to be able to create a ride
+
+### Questions
+
+-   Where will a logged in user be able to create a new note?
+    -   Logged in user will see a button `start a project` near profile information
+-   When creating a new project, where can the user add information?
+    -   User will be redirected to `/new-project` page
+-   Are there required fields for a project?
+    -   User needs both a name for the project and a description
+-   When a user creates a project, will there be a default image?
+    -   User will have a default image that they are encouraged to change.
+-   What if the user wants to delete or cancel a project?
+    -   User will see a delete button in the project page
+-   What if the user wants to add images to their project?
+    -   User will be able to add local images that will display in the project description.
+-   When a user creates a new project, where will they be redirected?
+    -   User will be redirected to the new project page `/:projectId`.
+
+### Acceptance Criteria
+
+1. Given that I'm a logged in user
+    - Then I will be able to see and click on `Start a Project` button
+2. When I clicked on `Start a Project`
+    - I will be redirected to `/new-project` page with a form field of name and description, and project thumbnail. The name and description field will be required.
+3. When I create a new project
+    - Project will be associated with my user id is created and user will be redirected to the `/:projectId` page.
+4. When I delete a project
+    - Project will be deleted and user will be redirected to the `/` page
+5. When I add images to the project
+    - User will be prompted to add images from their local files, then they will be saved through AWS and displayed in the project feed
