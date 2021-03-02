@@ -1,1 +1,1 @@
-Welcome to the Happenings wiki!
+Welcome to the Bikechain wiki!
