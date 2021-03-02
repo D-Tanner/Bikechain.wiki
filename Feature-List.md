@@ -14,10 +14,21 @@
 ### Rides
 
 * Users can create rides with a timeline and specific location 
-* User can 
-* Users follow rides and post about the rides with images 
-* Users can search for and find events by location and time or can find users who are familiar with areas in Colorado.
-* User have a profile page to see followed rides and users
+* Users can delete rides
+* User have the option to let users know they are a local and familiar with the ride
+* Users can commit themselves to rides. 
+* Users can post to rides with images and a description of their experiences
+
+### Searching for Rides
+* Users can interact with map API to find rides in a specific location
+* Users can filter rides based on the date 
+* Users can filter rides based on the level (experience) of the rider who posted the ride.  
+
+### Profile Page
+
+* User have a profile page to see following riders and their commitments
+* Users can edit their profile information 
+* Users have a history feed, showing the rides they have been on. 
 
 ***
 
